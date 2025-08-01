@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "354534895643",
+    "project_id": "gesture-guard-firebase",
+    "storage_bucket": "gesture-guard-firebase.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:354534895643:android:ce9da472abc03bc83d08be",
+        "android_client_info": {
+          "package_name": "com.example.gesture_guard"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyC8zVfzg1tpiYSXNwpP6xsS6maRTOepUkg"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
